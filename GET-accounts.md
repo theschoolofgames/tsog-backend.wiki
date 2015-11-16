@@ -8,6 +8,8 @@
 
 ### Response format
 
+Succeed
+
     {
       "succeed": true,
       "accounts": [
@@ -39,6 +41,14 @@
         },
         ...
       ]
+    }
+
+Failure
+
+    {
+      "succeed": false,
+      "code": 401,
+      "message": "Invalid school id."
     }
 
 ### Documentation
