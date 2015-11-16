@@ -3,7 +3,7 @@
 ### Parameters
 
 | Param         | Type   | Description                  |
-| ------------- |:------:| ----------------------------:|
+| ------------- | ------ | ---------------------------- |
 | user_id       | String | ID of student which to query |
 
 ### Response format
