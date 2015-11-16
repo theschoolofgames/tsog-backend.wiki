@@ -1,0 +1,1 @@
+This document lists all API methods, and details the authentication mechanism. Backend API uses HTTP and a RESTful endpoint structure. Request and response payloads are formatted as JSON.
