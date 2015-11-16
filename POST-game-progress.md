@@ -31,4 +31,4 @@ Failure
 
 ### Documentation
 
-Retrieve information about all games of selected user
+Save game user data to server database
