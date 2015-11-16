@@ -1,3 +1,5 @@
+####`GET /api/schools`
+
 ### Parameters
 
 No parameters
