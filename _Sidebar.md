@@ -1,1 +1,1 @@
-+ GET /api/accounts
++ [GET /api/accounts](https://github.com/theschoolofgames/tsog-backend/wiki/GET-accounts)
